@@ -1,0 +1,196 @@
+/* ===== Global ===== */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== Navbar ===== */
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* ===== Hero Section ===== */
+
+.hero-section {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+.hero-section h1 {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  margin-top: 15px;
+}
+
+/* ===== Buttons ===== */
+
+.btn-warning {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-warning:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Cards ===== */
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* ===== Booking Form ===== */
+
+.form-control,
+.form-select {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.4);
+  border-color: #ffc107;
+}
+
+.card-header {
+  padding: 25px;
+}
+
+/* ===== Section Titles ===== */
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+
+.footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+.footer h5 {
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* ===== Service Price ===== */
+
+.price {
+  color: #0d6efd;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+/* ===== Booking Success Page ===== */
+
+.success-box {
+  background: white;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.success-box h1 {
+  color: green;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 80px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .card img {
+    height: 220px;
+  }
+}
+/* ===== Login Page ===== */
+
+.login-card {
+  border-radius: 20px;
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.5);
+}
+
+.btn {
+  border-radius: 10px;
+  .card h1 {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.bg-dark h2 {
+  font-weight: bold;
+}
+}
